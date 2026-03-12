@@ -1,0 +1,48 @@
+# ==============================
+# Sistema operativo
+# ==============================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Windows
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ==============================
+# Editores de código
+# ==============================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (WebStorm, etc.)
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ==============================
+# Misceláneos
+# ==============================
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+
+# Variables de entorno
+.env
+.env.local
